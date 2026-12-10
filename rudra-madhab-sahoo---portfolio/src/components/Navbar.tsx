@@ -131,7 +131,6 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
           {/* Resume download — hosted copy of the exact PDF supplied by Madhab */}
           <a
             href="https://madhab.dpdns.org/resume.pdf"
-            download="Rudra-Madhab-Sahoo-Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             onClick={handleResumeClick}
@@ -202,7 +201,6 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
 
         <a
           href="https://madhab.dpdns.org/resume.pdf"
-          download="Rudra-Madhab-Sahoo-Resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
           onClick={() => { setMobileMenuOpen(false); handleResumeClick(); }}
