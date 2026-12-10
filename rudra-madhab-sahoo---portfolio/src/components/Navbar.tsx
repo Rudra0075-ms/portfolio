@@ -130,7 +130,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
 
           {/* Resume download — hosted copy of the exact PDF supplied by Madhab */}
           <a
-            href="https://d2ol7oe51mr4n9.cloudfront.net/user_3IMUuA6VOeYR1qjyAQszVEsmqUj/6edfe972-81e5-42f2-935f-c4935bac99ce.pdf"
+            href="https://madhab.dpdns.org/resume.pdf"
             download="Rudra-Madhab-Sahoo-Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
@@ -201,7 +201,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
         </div>
 
         <a
-          href="https://d2ol7oe51mr4n9.cloudfront.net/user_3IMUuA6VOeYR1qjyAQszVEsmqUj/6edfe972-81e5-42f2-935f-c4935bac99ce.pdf"
+          href="https://madhab.dpdns.org/resume.pdf"
           download="Rudra-Madhab-Sahoo-Resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
